@@ -1,0 +1,17 @@
+# The committed models were pickled with scikit-learn 1.7.2; other versions may
+# fail to load them or give different probabilities.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+lightgbm==4.6.0
+
+# Used by the V1 and V3 notebooks. The original version was not recorded.
+xgboost>=3.0,<4
+
+# Notebooks: live data and plots
+yfinance>=1.2,<2
+fredapi==0.5.2
+matplotlib>=3.10,<4
+seaborn>=0.13,<0.14
+jupyter>=1.1,<2
